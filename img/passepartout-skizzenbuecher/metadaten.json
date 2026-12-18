@@ -1,167 +1,449 @@
 [
   {
+    "nr": "SKB-01",
     "datei": "skb-pp-01-zwei-koepfe-liegend.jpg",
-    "titel": "Liegender Kopf in Moosgrün und Rostrot",
-    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007, rechte Seite: zwei liegende Köpfe, Aquarell über Bleistift, in Moosgrün, Rostrot und Kobaltblau gefasst. Datiert „Mi 20–22“, aus dem Kurs Portraitzeichnen.",
+    "titel": "Liegender Kopf in Moosgrün und Rostrot – Matthias Jaeger",
+    "werktitel": "Liegender Kopf in Moosgrün und Rostrot",
+    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007. Rechte Seite: zwei liegende Köpfe, Aquarell über Bleistift, in Moosgrün, Rostrot und Kobaltblau gefasst. Aus dem Kurs Portraitzeichnen. Aquarell über Bleistift auf Papier. Gerahmt: HALBE Classic · Alu 14 · Edelstahl gebürstet, Passepartout Museumskarton Naturweiß 3 mm, Glasmaß 30 × 40 cm.",
     "stichworte": [
       "Matthias Jaeger",
       "Skizzenbuch",
+      "Zeichnung",
+      "Passepartout",
+      "Neubrandenburg",
+      "Mecklenburg",
+      "Hellwart Jaeger Stiftung",
+      "HALBE Rahmen",
       "Aquarell",
       "Bleistift",
       "Portrait",
       "Kopf",
-      "Neubrandenburg",
-      "Mecklenburg",
-      "Zeichnung",
-      "Passepartout"
+      "Portraitzeichnen",
+      "Edelstahl gebürstet",
+      "Classic"
     ],
-    "rahmen": "Eiche natur",
-    "profilbreite_mm": 22,
-    "bildfenster_mm": [
-      150,
-      220
+    "technik": "Aquarell über Bleistift",
+    "rahmen": "HALBE Classic · Alu 14 · Edelstahl gebürstet",
+    "halbe": {
+      "modell": "Classic",
+      "profil": "Alu 14",
+      "farbe": "Edelstahl gebürstet",
+      "glasmass_mm": [
+        300,
+        400
+      ],
+      "passepartout": "Museumskarton Naturweiß, 3 mm"
+    },
+    "aussenmass_cm": [
+      32.8,
+      42.8
     ],
-    "passepartout_mm": [
-      270,
-      350
-    ],
-    "aussenmass_mm": [
-      314,
-      394
-    ],
+    "verkauft": false,
+    "status": "verfügbar (grüner Punkt)",
     "quelle": "img/skizzenbuecher/skb-b02.jpg",
     "kuenstler": "Matthias Jaeger (1945–2014)",
-    "rechte": "Hellwart Jaeger Stiftung"
+    "rechte": "© Hellwart Jaeger Stiftung"
   },
   {
+    "nr": "SKB-02",
     "datei": "skb-pp-02-profil-gruen-altrosa.jpg",
-    "titel": "Profil in Grün und Altrosa",
-    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007, linke Seite: Frauenprofil, breitflächig laviert in Olivgrün, Ocker und Altrosa über Bleistiftvorzeichnung.",
+    "titel": "Profil in Grün und Altrosa – Matthias Jaeger",
+    "werktitel": "Profil in Grün und Altrosa",
+    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007. Linke Seite: Frauenprofil, breitflächig laviert in Olivgrün, Ocker und Altrosa über Bleistiftvorzeichnung. Aquarell über Bleistift auf Papier. Gerahmt: HALBE Classic · Alu 14 · Mittelgrau matt, Passepartout Museumskarton Naturweiß 3 mm, Glasmaß 30 × 40 cm.",
     "stichworte": [
       "Matthias Jaeger",
       "Skizzenbuch",
+      "Zeichnung",
+      "Passepartout",
+      "Neubrandenburg",
+      "Mecklenburg",
+      "Hellwart Jaeger Stiftung",
+      "HALBE Rahmen",
       "Aquarell",
       "Profil",
       "Frauenbildnis",
       "Portrait",
       "Lavierung",
-      "Zeichnung",
-      "Passepartout"
+      "Mittelgrau matt",
+      "Classic"
     ],
-    "rahmen": "Nussbaum",
-    "profilbreite_mm": 22,
-    "bildfenster_mm": [
-      150,
-      226
+    "technik": "Aquarell über Bleistift",
+    "rahmen": "HALBE Classic · Alu 14 · Mittelgrau matt",
+    "halbe": {
+      "modell": "Classic",
+      "profil": "Alu 14",
+      "farbe": "Mittelgrau matt",
+      "glasmass_mm": [
+        300,
+        400
+      ],
+      "passepartout": "Museumskarton Naturweiß, 3 mm"
+    },
+    "aussenmass_cm": [
+      32.8,
+      42.8
     ],
-    "passepartout_mm": [
-      270,
-      356
-    ],
-    "aussenmass_mm": [
-      314,
-      400
-    ],
+    "verkauft": false,
+    "status": "verfügbar (grüner Punkt)",
     "quelle": "img/skizzenbuecher/skb-b03.jpg",
     "kuenstler": "Matthias Jaeger (1945–2014)",
-    "rechte": "Hellwart Jaeger Stiftung"
+    "rechte": "© Hellwart Jaeger Stiftung"
   },
   {
+    "nr": "SKB-03",
     "datei": "skb-pp-03-gesicht-blau-rose.jpg",
-    "titel": "Gesicht zwischen Blau und Rosé",
-    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007, linke Seite: frontales Frauengesicht in Bleistift, gerahmt von einer blauen und einer roséfarbenen Aquarellbahn. Signiert und datiert 2007.",
+    "titel": "Gesicht zwischen Blau und Rosé – Matthias Jaeger",
+    "werktitel": "Gesicht zwischen Blau und Rosé",
+    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007. Linke Seite: frontales Frauengesicht in Bleistift, gerahmt von einer blauen und einer roséfarbenen Aquarellbahn. Datiert 2007. Bleistift und Aquarell auf Papier. Gerahmt: HALBE Classic · Alu 14 · Chrom glänzend, Passepartout Museumskarton Naturweiß 3 mm, Glasmaß 30 × 40 cm.",
     "stichworte": [
       "Matthias Jaeger",
       "Skizzenbuch",
+      "Zeichnung",
+      "Passepartout",
+      "Neubrandenburg",
+      "Mecklenburg",
+      "Hellwart Jaeger Stiftung",
+      "HALBE Rahmen",
       "Aquarell",
       "Bleistift",
       "Gesicht",
       "Portrait",
       "2007",
-      "Zeichnung",
-      "Passepartout"
+      "Chrom glänzend",
+      "Classic"
     ],
-    "rahmen": "Ahorn hell",
-    "profilbreite_mm": 20,
-    "bildfenster_mm": [
-      150,
-      224
+    "technik": "Bleistift und Aquarell",
+    "rahmen": "HALBE Classic · Alu 14 · Chrom glänzend",
+    "halbe": {
+      "modell": "Classic",
+      "profil": "Alu 14",
+      "farbe": "Chrom glänzend",
+      "glasmass_mm": [
+        300,
+        400
+      ],
+      "passepartout": "Museumskarton Naturweiß, 3 mm"
+    },
+    "aussenmass_cm": [
+      32.8,
+      42.8
     ],
-    "passepartout_mm": [
-      270,
-      354
-    ],
-    "aussenmass_mm": [
-      310,
-      394
-    ],
+    "verkauft": false,
+    "status": "verfügbar (grüner Punkt)",
     "quelle": "img/skizzenbuecher/skb-b04.jpg",
     "kuenstler": "Matthias Jaeger (1945–2014)",
-    "rechte": "Hellwart Jaeger Stiftung"
+    "rechte": "© Hellwart Jaeger Stiftung"
   },
   {
+    "nr": "SKB-04",
     "datei": "skb-pp-04-kopf-mit-zigarette.jpg",
-    "titel": "Kopf mit Zigarette",
-    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007, rechte Seite: ein Kopf mit Zigarette, in wenigen Sekunden mit schwarzem Stift gesetzt, daneben handschriftliche Notizen.",
+    "titel": "Kopf mit Zigarette – Matthias Jaeger",
+    "werktitel": "Kopf mit Zigarette",
+    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007. Rechte Seite: ein Kopf mit Zigarette, in wenigen Sekunden mit schwarzem Stift gesetzt, daneben handschriftliche Notizen. Schwarzer Stift und Farbstift auf Papier. Gerahmt: HALBE Classic · Alu 14 · Schwarz matt, Passepartout Museumskarton Naturweiß 3 mm, Glasmaß 30 × 40 cm.",
     "stichworte": [
       "Matthias Jaeger",
       "Skizzenbuch",
+      "Zeichnung",
+      "Passepartout",
+      "Neubrandenburg",
+      "Mecklenburg",
+      "Hellwart Jaeger Stiftung",
+      "HALBE Rahmen",
       "Schnellskizze",
       "Kopf",
       "Raucher",
       "Portrait",
-      "Zeichnung",
-      "Passepartout"
+      "Schwarz matt",
+      "Classic"
     ],
-    "rahmen": "Holz schwarz matt",
-    "profilbreite_mm": 18,
-    "bildfenster_mm": [
-      150,
-      217
+    "technik": "Schwarzer Stift und Farbstift",
+    "rahmen": "HALBE Classic · Alu 14 · Schwarz matt",
+    "halbe": {
+      "modell": "Classic",
+      "profil": "Alu 14",
+      "farbe": "Schwarz matt",
+      "glasmass_mm": [
+        300,
+        400
+      ],
+      "passepartout": "Museumskarton Naturweiß, 3 mm"
+    },
+    "aussenmass_cm": [
+      32.8,
+      42.8
     ],
-    "passepartout_mm": [
-      270,
-      347
-    ],
-    "aussenmass_mm": [
-      306,
-      383
-    ],
+    "verkauft": false,
+    "status": "verfügbar (grüner Punkt)",
     "quelle": "img/skizzenbuecher/skb-b06.jpg",
     "kuenstler": "Matthias Jaeger (1945–2014)",
-    "rechte": "Hellwart Jaeger Stiftung"
+    "rechte": "© Hellwart Jaeger Stiftung"
   },
   {
+    "nr": "SKB-05",
     "datei": "skb-pp-05-fenster-mit-pflanzen.jpg",
-    "titel": "Fenster mit Zimmerpflanzen",
-    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007, linke Seite: ein Fenster mit Töpfen und Zimmerpflanzen, präzise in Bleistift gebaut. Datiert 28.9.2005.",
+    "titel": "Fenster mit Zimmerpflanzen – Matthias Jaeger",
+    "werktitel": "Fenster mit Zimmerpflanzen",
+    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007. Linke Seite: ein Fenster mit Töpfen und Zimmerpflanzen, präzise in Bleistift gebaut. Datiert 28.9.2005. Bleistift auf Papier. Gerahmt: HALBE Distance 20 · Alu 18 · Schwarz matt, Passepartout Museumskarton Naturweiß 3 mm, Glasmaß 30 × 40 cm.",
     "stichworte": [
       "Matthias Jaeger",
       "Skizzenbuch",
+      "Zeichnung",
+      "Passepartout",
+      "Neubrandenburg",
+      "Mecklenburg",
+      "Hellwart Jaeger Stiftung",
+      "HALBE Rahmen",
       "Bleistift",
       "Fenster",
       "Interieur",
       "Zimmerpflanzen",
       "2005",
-      "Zeichnung",
-      "Passepartout"
+      "Schwarz matt",
+      "Distance"
     ],
-    "rahmen": "Holz weiß lasiert",
-    "profilbreite_mm": 20,
-    "bildfenster_mm": [
-      150,
-      218
+    "technik": "Bleistift",
+    "rahmen": "HALBE Distance 20 · Alu 18 · Schwarz matt",
+    "halbe": {
+      "modell": "Distance 20",
+      "profil": "Alu 18",
+      "farbe": "Schwarz matt",
+      "glasmass_mm": [
+        300,
+        400
+      ],
+      "passepartout": "Museumskarton Naturweiß, 3 mm"
+    },
+    "aussenmass_cm": [
+      34.8,
+      44.8
     ],
-    "passepartout_mm": [
-      270,
-      348
-    ],
-    "aussenmass_mm": [
-      310,
-      388
-    ],
+    "verkauft": false,
+    "status": "verfügbar (grüner Punkt)",
     "quelle": "img/skizzenbuecher/skb-b08.jpg",
     "kuenstler": "Matthias Jaeger (1945–2014)",
-    "rechte": "Hellwart Jaeger Stiftung"
+    "rechte": "© Hellwart Jaeger Stiftung"
+  },
+  {
+    "nr": "SKB-06",
+    "datei": "skb-pp-06-lesendes-kind.jpg",
+    "titel": "Lesendes Kind – Matthias Jaeger",
+    "werktitel": "Lesendes Kind",
+    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007. Rechte Seite: ein lesendes Kind, in Kohle über orangefarbener Rötelschraffur; darüber die Notiz „Schwanenpflege“. Kohle und Rötel auf Papier. Gerahmt: HALBE Classic · Alu 14 · Edelstahl gebürstet, Passepartout Museumskarton Naturweiß 3 mm, Glasmaß 30 × 40 cm.",
+    "stichworte": [
+      "Matthias Jaeger",
+      "Skizzenbuch",
+      "Zeichnung",
+      "Passepartout",
+      "Neubrandenburg",
+      "Mecklenburg",
+      "Hellwart Jaeger Stiftung",
+      "HALBE Rahmen",
+      "Kohle",
+      "Rötel",
+      "Kind",
+      "Lesen",
+      "Figur",
+      "Edelstahl gebürstet",
+      "Classic"
+    ],
+    "technik": "Kohle und Rötel",
+    "rahmen": "HALBE Classic · Alu 14 · Edelstahl gebürstet",
+    "halbe": {
+      "modell": "Classic",
+      "profil": "Alu 14",
+      "farbe": "Edelstahl gebürstet",
+      "glasmass_mm": [
+        300,
+        400
+      ],
+      "passepartout": "Museumskarton Naturweiß, 3 mm"
+    },
+    "aussenmass_cm": [
+      32.8,
+      42.8
+    ],
+    "verkauft": false,
+    "status": "verfügbar (grüner Punkt)",
+    "quelle": "img/skizzenbuecher/skb-b05.jpg",
+    "kuenstler": "Matthias Jaeger (1945–2014)",
+    "rechte": "© Hellwart Jaeger Stiftung"
+  },
+  {
+    "nr": "SKB-07",
+    "datei": "skb-pp-07-figur-und-pflanze.jpg",
+    "titel": "Figur und Pflanze – Matthias Jaeger",
+    "werktitel": "Figur und Pflanze",
+    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007. Rechte Seite: eine stehende Figur hinter einer Zimmerpflanze, rasch in Bleistift umrissen; Bewegung statt fertiges Bild. Bleistift auf Papier. Gerahmt: HALBE Distance 20 · Alu 18 · Schwarz matt, Passepartout Museumskarton Naturweiß 3 mm, Glasmaß 30 × 40 cm.",
+    "stichworte": [
+      "Matthias Jaeger",
+      "Skizzenbuch",
+      "Zeichnung",
+      "Passepartout",
+      "Neubrandenburg",
+      "Mecklenburg",
+      "Hellwart Jaeger Stiftung",
+      "HALBE Rahmen",
+      "Bleistift",
+      "Figur",
+      "Bewegung",
+      "Pflanze",
+      "Schwarz matt",
+      "Distance"
+    ],
+    "technik": "Bleistift",
+    "rahmen": "HALBE Distance 20 · Alu 18 · Schwarz matt",
+    "halbe": {
+      "modell": "Distance 20",
+      "profil": "Alu 18",
+      "farbe": "Schwarz matt",
+      "glasmass_mm": [
+        300,
+        400
+      ],
+      "passepartout": "Museumskarton Naturweiß, 3 mm"
+    },
+    "aussenmass_cm": [
+      34.8,
+      44.8
+    ],
+    "verkauft": false,
+    "status": "verfügbar (grüner Punkt)",
+    "quelle": "img/skizzenbuecher/skb-b07.jpg",
+    "kuenstler": "Matthias Jaeger (1945–2014)",
+    "rechte": "© Hellwart Jaeger Stiftung"
+  },
+  {
+    "nr": "SKB-08",
+    "datei": "skb-pp-08-das-skizzenbuch-als-fixpunkt.jpg",
+    "titel": "Das Skizzenbuch als Fixpunkt – Matthias Jaeger",
+    "werktitel": "Das Skizzenbuch als Fixpunkt",
+    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007. Rechte Seite: eine Seite über das Sehen selbst — Formen, Winkel, Überschneidungen, Proportionen, Perspektiven — und die Anweisung, Szenen zu suchen, die den eigenen Fotografien entsprechen. Kugelschreiber auf Papier. Gerahmt: HALBE Classic · Alu 14 · Chrom glänzend, Passepartout Museumskarton Naturweiß 3 mm, Glasmaß 30 × 40 cm.",
+    "stichworte": [
+      "Matthias Jaeger",
+      "Skizzenbuch",
+      "Zeichnung",
+      "Passepartout",
+      "Neubrandenburg",
+      "Mecklenburg",
+      "Hellwart Jaeger Stiftung",
+      "HALBE Rahmen",
+      "Handschrift",
+      "Notizen",
+      "Kunsttheorie",
+      "Wahrnehmung",
+      "Perspektive",
+      "Chrom glänzend",
+      "Classic"
+    ],
+    "technik": "Kugelschreiber",
+    "rahmen": "HALBE Classic · Alu 14 · Chrom glänzend",
+    "halbe": {
+      "modell": "Classic",
+      "profil": "Alu 14",
+      "farbe": "Chrom glänzend",
+      "glasmass_mm": [
+        300,
+        400
+      ],
+      "passepartout": "Museumskarton Naturweiß, 3 mm"
+    },
+    "aussenmass_cm": [
+      32.8,
+      42.8
+    ],
+    "verkauft": false,
+    "status": "verfügbar (grüner Punkt)",
+    "quelle": "img/skizzenbuecher/skb-b09.jpg",
+    "kuenstler": "Matthias Jaeger (1945–2014)",
+    "rechte": "© Hellwart Jaeger Stiftung"
+  },
+  {
+    "nr": "SKB-09",
+    "datei": "skb-pp-09-rio-kyoto-agenda-21.jpg",
+    "titel": "Rio, Kyoto, Agenda 21 – Matthias Jaeger",
+    "werktitel": "Rio, Kyoto, Agenda 21",
+    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007. Linke Seite: dieselbe Hand, die Köpfe zeichnet, sortiert hier Konferenzen und Begriffe — Rio 1992, Kyoto, Weltklima, Umweltbildung. Das Skizzenbuch ist auch ein Denkbuch. Bleistift und Kugelschreiber auf Papier. Gerahmt: HALBE Classic · Alu 14 · Mittelgrau matt, Passepartout Museumskarton Naturweiß 3 mm, Glasmaß 30 × 40 cm.",
+    "stichworte": [
+      "Matthias Jaeger",
+      "Skizzenbuch",
+      "Zeichnung",
+      "Passepartout",
+      "Neubrandenburg",
+      "Mecklenburg",
+      "Hellwart Jaeger Stiftung",
+      "HALBE Rahmen",
+      "Handschrift",
+      "Notizen",
+      "Umweltbildung",
+      "Agenda 21",
+      "Kyoto",
+      "Mittelgrau matt",
+      "Classic"
+    ],
+    "technik": "Bleistift und Kugelschreiber",
+    "rahmen": "HALBE Classic · Alu 14 · Mittelgrau matt",
+    "halbe": {
+      "modell": "Classic",
+      "profil": "Alu 14",
+      "farbe": "Mittelgrau matt",
+      "glasmass_mm": [
+        300,
+        400
+      ],
+      "passepartout": "Museumskarton Naturweiß, 3 mm"
+    },
+    "aussenmass_cm": [
+      32.8,
+      42.8
+    ],
+    "verkauft": false,
+    "status": "verfügbar (grüner Punkt)",
+    "quelle": "img/skizzenbuecher/skb-b10.jpg",
+    "kuenstler": "Matthias Jaeger (1945–2014)",
+    "rechte": "© Hellwart Jaeger Stiftung"
+  },
+  {
+    "nr": "SKB-10",
+    "datei": "skb-pp-10-kalender-quergelegt.jpg",
+    "titel": "Kalender, quergelegt – Matthias Jaeger",
+    "werktitel": "Kalender, quergelegt",
+    "beschreibung": "Matthias Jaeger, Skizzenbuch 2005–2007. Rechte Seite, gedreht: ein selbstgezeichnetes Monatsraster mit Terminen und Notizen, im Buch quer notiert. Kugelschreiber auf Papier. Gerahmt: HALBE Classic · Alu 8 · Edelstahl gebürstet, Passepartout Museumskarton Naturweiß 3 mm, Glasmaß 40 × 30 cm.",
+    "stichworte": [
+      "Matthias Jaeger",
+      "Skizzenbuch",
+      "Zeichnung",
+      "Passepartout",
+      "Neubrandenburg",
+      "Mecklenburg",
+      "Hellwart Jaeger Stiftung",
+      "HALBE Rahmen",
+      "Handschrift",
+      "Kalender",
+      "Raster",
+      "Notizen",
+      "Edelstahl gebürstet",
+      "Classic"
+    ],
+    "technik": "Kugelschreiber",
+    "rahmen": "HALBE Classic · Alu 8 · Edelstahl gebürstet",
+    "halbe": {
+      "modell": "Classic",
+      "profil": "Alu 8",
+      "farbe": "Edelstahl gebürstet",
+      "glasmass_mm": [
+        400,
+        300
+      ],
+      "passepartout": "Museumskarton Naturweiß, 3 mm"
+    },
+    "aussenmass_cm": [
+      41.6,
+      31.6
+    ],
+    "verkauft": false,
+    "status": "verfügbar (grüner Punkt)",
+    "quelle": "img/skizzenbuecher/skb-b11.jpg",
+    "kuenstler": "Matthias Jaeger (1945–2014)",
+    "rechte": "© Hellwart Jaeger Stiftung"
   }
 ]
