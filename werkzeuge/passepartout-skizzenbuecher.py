@@ -8,7 +8,7 @@ import sys, json, numpy as np
 from PIL import Image, ImageFilter, ImageDraw, ImageFont
 
 SRC, OUT = sys.argv[1], sys.argv[2]
-PX = 4.0  # px pro mm
+PX = 6.0  # px pro mm (ergibt ca. 3000 px Bildhöhe, scharf auch auf 4K)
 
 # HALBE Alu-Oberflächen (laut halbe-rahmen.de, Profil- und Farbübersicht)
 FINISH = {
@@ -72,7 +72,8 @@ COMMON_KEYS = ["Matthias Jaeger", "Skizzenbuch", "Zeichnung", "Passepartout", "N
 
 MAT = (240, 236, 226)        # Museumskarton Naturweiß (angenähert)
 MAT_CORE = (250, 248, 242)
-WALL = (234, 232, 228)
+WALL = (208, 201, 188)          # Grau-Chamois
+WALL_SHADOW = (88, 82, 72)
 FONT = "/usr/share/fonts/truetype/dejavu/"
 
 
@@ -215,25 +216,27 @@ def glass_sheen(img):
 # ---------- Galerieschild ----------
 
 def label_img(p, rahmen_txt, size_txt):
+    F = PX / 4  # Schriftgrößen sind für 4 px/mm gesetzt
+    z = lambda v: int(round(v * F))
     w, h = int(110 * PX), int(64 * PX)
     card = Image.new("RGB", (w, h), (252, 251, 248))
     d = ImageDraw.Draw(card)
-    f_b = ImageFont.truetype(FONT + "DejaVuSans-Bold.ttf", 21)
-    f_i = ImageFont.truetype(FONT + "DejaVuSerif-Italic.ttf", 22) if _exists(FONT + "DejaVuSerif-Italic.ttf") else ImageFont.truetype("/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf", 24)
-    f_r = ImageFont.truetype(FONT + "DejaVuSans.ttf", 14)
-    x, y = 22, 20
-    d.text((x, y), "Matthias Jaeger", font=f_b, fill=(25, 25, 25)); y += 26
-    d.text((x, y), "1945 – 2014", font=f_r, fill=(90, 90, 90)); y += 30
-    y = wrap(d, p["title"], f_i, x, y, w - 2 * x, (25, 25, 25), 27) + 6
+    f_b = ImageFont.truetype(FONT + "DejaVuSans-Bold.ttf", z(21))
+    f_i = ImageFont.truetype("/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf", z(24))
+    f_r = ImageFont.truetype(FONT + "DejaVuSans.ttf", z(14))
+    x, y = z(22), z(20)
+    d.text((x, y), "Matthias Jaeger", font=f_b, fill=(25, 25, 25)); y += z(26)
+    d.text((x, y), "1945 – 2014", font=f_r, fill=(90, 90, 90)); y += z(30)
+    y = wrap(d, p["title"], f_i, x, y, w - 2 * x, (25, 25, 25), z(27)) + z(6)
     for line in (f"{p['technik']} auf Papier", "Skizzenbuch, 2005–2007", rahmen_txt, size_txt):
-        y = wrap(d, line, f_r, x, y, w - 2 * x - 30, (70, 70, 70), 19)
-    d.text((x, h - 30), f"SKB-{p['nr']:02d}", font=f_r, fill=(120, 120, 120))
-    r = 11
-    cx, cy = w - 30, h - 24
+        y = wrap(d, line, f_r, x, y, w - 2 * x - z(30), (70, 70, 70), z(19))
+    d.text((x, h - z(30)), f"SKB-{p['nr']:02d}", font=f_r, fill=(120, 120, 120))
+    r = z(11)
+    cx, cy = w - z(30), h - z(24)
     col = (196, 30, 36) if p["verkauft"] else (34, 150, 70)
     d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=col)
-    d.ellipse([cx - r + 4, cy - r + 3, cx - r + 10, cy - r + 8], fill=tuple(min(255, c + 70) for c in col))
-    d.rectangle([0, 0, w - 1, h - 1], outline=(215, 212, 205))
+    d.ellipse([cx - r + z(4), cy - r + z(3), cx - r + z(10), cy - r + z(8)], fill=tuple(min(255, c + 70) for c in col))
+    d.rectangle([0, 0, w - 1, h - 1], outline=(215, 212, 205), width=max(1, z(1)))
     return card
 
 
@@ -279,23 +282,23 @@ def build(p):
     fr = frame_img(W, H, fw, p["finish"], p["nr"] * 13)
     fr.paste(inner, (fw, fw))
 
-    pad_x, pad_top, pad_bottom = int(55 * PX), int(45 * PX), int(105 * PX)
-    wall = Image.new("RGB", (W + 2 * pad_x, H + pad_top + pad_bottom), WALL)
-    depth = 26 if p["profil"] == "Alu 18" or distance else 16
-    sh = Image.new("L", wall.size, 0)
-    ImageDraw.Draw(sh).rectangle([pad_x + 10, pad_top + depth, pad_x + W + 10, pad_top + H + depth], fill=125)
-    sh = sh.filter(ImageFilter.GaussianBlur(26))
-    wall = Image.composite(Image.new("RGB", wall.size, (95, 92, 86)), wall, sh)
-    wall.paste(fr, (pad_x, pad_top))
-
     out_w, out_h = round(W / PX), round(H / PX)
     rahmen_txt = f"HALBE {p['modell']} · {p['profil']} · {FINISH[p['finish']]}"
     size_txt = f"Passepartout Museumskarton · {gw // 10} × {gh // 10} cm"
     lab = label_img(p, rahmen_txt, size_txt)
+
+    # Schild rechts neben dem Rahmen, unten bündig: der Rahmen füllt so ~92 % der Bildhöhe
+    pad_y, pad_l, gap_l, pad_r = int(18 * PX), int(28 * PX), int(26 * PX), int(28 * PX)
+    wall = Image.new("RGB", (pad_l + W + gap_l + lab.width + pad_r, H + 2 * pad_y), WALL)
+    depth = int((6.5 if p["profil"] == "Alu 18" or distance else 4) * PX)
+    sh = Image.new("L", wall.size, 0)
+    ImageDraw.Draw(sh).rectangle([pad_l + depth // 3, pad_y + depth, pad_l + W + depth // 3, pad_y + H + depth], fill=125)
+    wall = Image.composite(Image.new("RGB", wall.size, WALL_SHADOW), wall, sh.filter(ImageFilter.GaussianBlur(6.5 * PX)))
+    wall.paste(fr, (pad_l, pad_y))
+    lx, ly = pad_l + W + gap_l, pad_y + H - lab.height
     ls = Image.new("L", wall.size, 0)
-    lx, ly = (wall.width - lab.width) // 2, pad_top + H + int(28 * PX)
-    ImageDraw.Draw(ls).rectangle([lx + 2, ly + 4, lx + lab.width + 2, ly + lab.height + 4], fill=70)
-    wall = Image.composite(Image.new("RGB", wall.size, (110, 106, 100)), wall, ls.filter(ImageFilter.GaussianBlur(5)))
+    ImageDraw.Draw(ls).rectangle([lx + int(0.5 * PX), ly + PX, lx + lab.width + int(0.5 * PX), ly + lab.height + PX], fill=70)
+    wall = Image.composite(Image.new("RGB", wall.size, WALL_SHADOW), wall, ls.filter(ImageFilter.GaussianBlur(1.3 * PX)))
     wall.paste(lab, (lx, ly))
 
     fname = f"skb-pp-{p['nr']:02d}-{p['slug']}.jpg"
